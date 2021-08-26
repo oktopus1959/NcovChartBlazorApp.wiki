@@ -1,6 +1,27 @@
 # 新型コロナ 新規陽性者数グラフについて
 https://ncov.oktopus59.net/ で公開している各種グラフについてのお話。
 
+## 重症者数グラフ その2 (2021/8/27)
+https://ncov.oktopus59.net/forecast <br/>
+
+[前回の調整](https://github.com/oktopus1959/NcovChartBlazorApp/wiki/Home/_edit#%E9%87%8D%E7%97%87%E8%80%85%E6%95%B0%E3%82%B0%E3%83%A9%E3%83%95-202186)をしてから10日ほど経過したあたり(8/15あたり)から、また乖離が発生してきました。
+
+![image](https://user-images.githubusercontent.com/69497430/131047264-c7dc1432-c9a6-4e5e-b9c4-eab077b7e6de.png)
+
+今度は、実数値が予測値を大幅に下回っています。
+考えられる原因としては、以下があげられると思います。
+1. 重症者用の病床が満床になってしまい、重症者のカウントができなくなった
+2. ワクチンの接種が進み、発症しても重症化しにくくなった
+
+作者としては 1 のほうの要因が大きいのではないかと思っていますが、一応、2の要因も取り込んで重症化率を再調整しました。
+下図を見てもらえばわかると思いますが、相当に絞り込んでいます。
+
+![image](https://user-images.githubusercontent.com/69497430/131047148-83bf90ed-ed2b-4ca2-bfc9-d6c86e7d468e.png)
+
+新しいグラフは下図となります。今後、ワクチン接種がさらに進んで、本当に重症者・死亡者が激減してくれることを願うのみです。
+
+![image](https://user-images.githubusercontent.com/69497430/131047339-7aa807ea-4f0a-47d6-96de-7cfea3b55422.png)
+
 ## 重症者数グラフ (2021/8/6)
 https://ncov.oktopus59.net/forecast <br/>
 もともと、この重症者数の推移をある程度予測したいと思って始めたサイトです。
